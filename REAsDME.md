@@ -1,11 +1,10 @@
 <div align="center">
 
-<img src="https://demolab.com" alt="Terminal Header" />
+# `> limedev`
 
-<br/>
+**Full-Stack Developer • AI & Automation • SaaS Builder**
 
 <img src="https://komarev.com" alt="Profile Views" />
-<img src="https://shields.io" alt="Status" />
 <img src="https://shields.io" alt="Location" />
 
 </div>
@@ -16,82 +15,38 @@
 
 ```json
 {
-  "user": "limedev",
-  "role": "Full-Stack Developer & System Builder",
-  "clearance": "ROOT",
+  "alias": "limedev",
+  "role": "Full-Stack Developer & Builder",
   "location": "Portugal",
-  "focus": [
-    "Full-Stack Web Engineering",
-    "AI Agents & LLM Integration",
-    "Workflow Automation",
-    "SaaS Architecture"
-  ],
-  "motto": "Exploit problems. Patch with code. Deploy at scale."
+  "focus": ["Web Apps", "AI Agents", "Automation", "SaaS"],
+  "mission": "Turning ideas into clean, scalable software."
 }
 ```
 
 ---
 
-### `> cat /etc/tech_stack`
+### `> tech_stack`
 
 <div align="center">
 
-<img src="https://skillicons.dev" alt="Frontend" />
-<br/>
-<img src="https://skillicons.dev" alt="Backend & Tools" />
+<img src="https://skillicons.dev" alt="Tech Stack" />
 
 </div>
 
 ---
 
-### `> ./check_active_processes.sh`
-
-```bash
-PID    PROCESS_NAME               STATUS       LOAD
------------------------------------------------------
-1042   saas-core-engine           [SHIPPING]   98.4%
-2088   ai-automation-pipeline     [BUILDING]   87.2%
-3104   nextjs-fullstack-apps      [BUILDING]   91.0%
-4096   security-and-sys-ops       [LEARNING]   64.5%
-```
-
----
-
-### `> tail -f /var/log/github_telemetry.log`
+### `> stats`
 
 <div align="center">
 
-<img height="165" src="https://vercel.app" alt="GitHub Stats" />
-<img height="165" src="https://vercel.app" alt="Top Languages" />
-
-<br/>
-
-<img src="https://vercel.app" alt="Profile Details" />
-
-<br/>
-
-<img height="165" src="https://demolab.com" alt="GitHub Streak" />
-<img height="165" src="https://vercel.app" alt="Productive Time" />
+<img height="160" src="https://vercel.app" alt="Stats" />
+<img height="160" src="https://vercel.app" alt="Languages" />
 
 </div>
 
 ---
 
-### `> ./run_grid_crawler.exe`
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
-  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
-  <img alt="GitHub Contribution Snake" src="https://githubusercontent.com" />
-</picture>
-
-</div>
-
----
-
-### `> ssh connect@limedev`
+### `> connect`
 
 <div align="center">
 
@@ -101,9 +56,5 @@ PID    PROCESS_NAME               STATUS       LOAD
 <a href="mailto:spwebfamily@gmail.com">
   <img src="https://shields.io" alt="Email" />
 </a>
-
-<br/><br/>
-
-<img src="https://demolab.com." alt="Footer Terminal" />
 
 </div>
