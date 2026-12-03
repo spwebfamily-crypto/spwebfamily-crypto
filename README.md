@@ -6,7 +6,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B16,100:00FF41&height=120&section=header" />
 
-**RODRIGO LIMA** · `LIMEDEV`
+ · `LIMEDEV`
 
 `DEVELOPER` • `VIBE HACKER` • `AI ENTHUSIAST`
 
